@@ -36,7 +36,7 @@ This project is currently in the development phase. Features and functionality m
 
 3. Run the game:
    ```bash
-   java -cp bin _00_MineFieldGame.MineField
+   java -cp bin MineField
    ```
 
 4. Enter the grid size (rows and columns).
